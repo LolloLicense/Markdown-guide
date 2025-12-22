@@ -12,3 +12,4 @@ Checklist
 - [Markdown cheat](https://www.markdownguide.org/cheat-sheet/)
 - [Badges](https://shields.io)
 - [Badges from Github profile](https://github.com/alexandresanlim/Badges4-README.md-Profile?tab=readme-ov-file#-static)
+- [Emoijs for Git](https://gitmoji.dev)
