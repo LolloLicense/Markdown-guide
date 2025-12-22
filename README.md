@@ -1,2 +1,14 @@
-# HTML
-Checklista och länkar till HTML-projekt 
+# HTML & Markdown guide
+Checklist
+
+
+## Links for HTML
+- [Library of HTML](https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements)
+
+## Links to learn HTML or refresh your memory
+- [Learn HTML]([https://web.dev/learn/accessibility/](https://web.dev/learn/html/welcome))
+  
+## Markdown & Badges
+- [Markdown cheat](https://www.markdownguide.org/cheat-sheet/)
+- [Badges](https://shields.io)
+- [Badges from Github profile](https://github.com/alexandresanlim/Badges4-README.md-Profile?tab=readme-ov-file#-static)
