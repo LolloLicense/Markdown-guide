@@ -17,6 +17,7 @@ Checklist
 - [Badges from Github profile](https://github.com/Ileriayo/markdown-badges)
 - [Emoijs for Git](https://gitmoji.dev)
 - [Skapa struktur i README.md](https://readme.so/editor)
+- [Swiper API](https://swiperjs.com/swiper-api)
 
 ## Images
 - [Compressed jpg](https://tinyjpg.com)
